@@ -1,4 +1,22 @@
 - commits:
+    - subject: Update tokens with new brand values
+      hash: fd3892d875bbd38b5c7b45a5170f80ab399e42a8
+      body: ""
+      footer:
+        Change-type: major
+        change-type: major
+      author: Jonathan Berger
+    - subject: Update tokens with new brand values
+      hash: 61629432e0fc06e2fd1e2dbc8b137866c2226917
+      body: ""
+      footer:
+        Change-type: major
+        change-type: major
+      author: Jonathan Berger
+  version: 2.0.0
+  title: ""
+  date: 2026-12-07T09:32:32.413Z
+- commits:
     - subject: "Add id-token: write permission for NPM OIDC publishing"
       hash: c935cdb949618daa1d9949927266e5ecab57d85f
       body: ""
